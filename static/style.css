@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Marhey:wght@300..700&display=swap');
+* {
+    font-family: Marhey;
+}
+h1,p{
+    text-align: center;
+    
+}
+body{
+    text-align: center;
+    background-color: hsla(205, 50%, 28%, 0.601);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg,#234C6A,#456882);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 1s;
+    
+    
+    
+    
+}
+a:hover{
+    background: linear-gradient(135deg,#234c6ab9,#456882ac);
+}
+a:active{
+    scale: 0.9;
+}
+h1{
+    color: hsla(205, 50%, 28%, 0.601);
+    transition: 1s;
+    
+}
+h1:hover{
+    color: hsl(214, 50%, 28%);
+}
+div{
+    border-radius: 20px;
+    text-align: center;
+    border: white solid 1px;
+    background-color: white;
+    width: 300px;
+    height: 200px;
+
+    
+
+}
+
+button{
+    background-color: green;
+    border-radius: 5px;
+    color: white;
+    width: 280px;
+    border: none;
+    transition: 1s;
+    
+}
+button:hover{
+    cursor: pointer;
+    background-color: hsla(120, 89%, 17%, 0.686);
+}
+#bc{
+    background-color: blue;
+}
+.logout{
+    background-color: #042121;
+    color: wheat;
+    position: absolute;
+    left: 1px;
+    bottom: 1px;
+}
